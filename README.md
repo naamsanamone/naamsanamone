@@ -3,7 +3,7 @@
 # Hey there, I'm Sai Venkat 👋
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=680&lines=AI+Evaluation+Specialist+%7C+Agentic+AI+Trainer;LLM+Evaluation+%C2%B7+RLHF+%C2%B7+Red-Teaming+%C2%B7+RAG+Pipelines;LangGraph+%C2%B7+LangChain+%C2%B7+RAGAS+%C2%B7+DeepEval;Ex-FedEx+(70K%2B+scans)+%C2%B7+TCS+Systems+Engineer;Builder+of+LinkedApply+Pro+%26+DeGhost" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=680&lines=AI+Evaluation+Specialist+%7C+Agentic+AI+Trainer;LLM+Evaluation+%C2%B7+RLHF+%C2%B7+Red-Teaming+%C2%B7+RAG+Pipelines;LangGraph+%C2%B7+LangChain+%C2%B7+RAGAS+%C2%B7+DeepEval;Ex-FedEx+Compliance+%C2%B7+TCS+Systems+Engineer;Builder+of+LinkedApply+Pro+%26+DeGhost" alt="Typing SVG" />
 </a>
 
 <br />
@@ -24,7 +24,7 @@
 - 🤖 **AI Evaluation Specialist with 3.7 YOE** in software engineering, including **2+ years** designing production-grade **Agentic AI systems, RAG pipelines, and LLM-integrated workflows** using LangChain, LangGraph, LangSmith, and Python (FastAPI) alongside enterprise Java/Spring Boot microservices.
 - 🔍 **Proficient in LLM Evaluation**: Preference ranking, pairwise comparison, hallucination detection, red-teaming, and benchmark frameworks (**RAGAS, DeepEval, HumanEval, SWE-bench**). Studied RLHF pipelines (DPO, PPO, Reward Modeling) and safety tools (NeMo Guardrails, Llama Guard, Garak, PyRIT).
 - 🏢 **Current**: Systems Engineer at **TCS** — core banking microservices for the Loan Processing Platform (LPP), KYC service with BRE/CIBIL/DMS integrations, exploring AI-assisted verification workflows.
-- 📦 **Ex-FedEx (Mphasis Ltd)**: Built an **AI-Based Test Case Generation Engine** (LLMs + FAISS, ~40% QA effort reduction), architected **LangGraph agentic workflows** for legacy code modernization, and developed **RAG-powered compliance scanning** across **70,000+ daily package scans**.
+- 📦 **Ex-FedEx (Mphasis Ltd)**: Built an **AI-Based Test Case Generation Engine** (LLMs + FAISS, ~40% QA effort reduction), architected **LangGraph agentic workflows** for legacy code modernization, and developed **RAG-powered compliance scanning** for FedEx global regulatory compliance.
 - 🚀 **0-to-1 Product Builder**: Creator of **LinkedApply Pro** (Chrome Web Store — semantic ATS matching) and **DeGhost** (Live on Render — real-time AI integrity detection).
 - 🧩 **Algorithmic Rigor**: Solved **300+ problems on LeetCode** in Java & Python across graphs, dynamic programming, and concurrency.
 - 📜 **Certifications**: **Certified SAFe 6 Practitioner** & **Microsoft Certified: Azure Fundamentals (AZ-900)**.
@@ -100,7 +100,6 @@
     <tr>
       <td align="center"><b>3.7 YOE</b><br>Software & AI Engineering</td>
       <td align="center"><b>2+ Yrs</b><br>Agentic AI & Prod RAG</td>
-      <td align="center"><b>70K+ / day</b><br>FedEx Cargo Scans</td>
       <td align="center"><b>&lt;150ms</b><br>DeGhost CV Latency</td>
       <td align="center"><b>300+ Solved</b><br>LeetCode (Java/Python)</td>
     </tr>
