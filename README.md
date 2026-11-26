@@ -28,7 +28,8 @@
 - 🚀 **0-to-1 Product Builder**: Creator of **LinkedApply Pro** (Chrome Web Store — semantic ATS matching) and **DeGhost** (Live on Render — real-time AI integrity detection).
 - 🧩 **Algorithmic Rigor**: Solved **300+ problems on LeetCode** in Java & Python across graphs, dynamic programming, and concurrency.
 - 📜 **Certifications**: **Certified SAFe 6 Practitioner** & **Microsoft Certified: Azure Fundamentals (AZ-900)**.
-- 🏆 **Research**: Published deep learning research on lung cancer detection (*ResNet-50*) at *IJARBEST* (Won **Best Paper Award**).
+- 🎓 **Education**: B.Tech in Information Technology from **Pondicherry University** (CGPA: 7.97), coursework aligned with CSE — C, C++, Java, Python, DSA, OS, DBMS.
+- 🏆 **Final Year Project**: Lung Cancer Prediction Model using deep learning (*ResNet-50*) for medical image-based cancer detection — published in *IJARBEST*, **Best Paper Award**.
 
 ---
 
